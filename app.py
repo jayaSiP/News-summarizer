@@ -13,12 +13,28 @@ load_dotenv()
 # ---------------- PAGE CONFIG ----------------
 
 st.set_page_config(
-    page_title="Newsly | AI News Intelligence",
+    page_title="Newsly - AI News Summarizer",
     page_icon="📰",
     layout="wide",
-    initial_sidebar_state="expanded"
-)
+    menu_items={
+        "About": """
+        ## Newsly – AI News Summarizer
 
+        Developed by **Jaya Singh**
+
+        A GenAI-powered news summarization application built using
+        Python, LangChain, Groq, Tavily and Streamlit.
+
+        **Author:** Jaya Singh
+
+        **Email:** jayaasinghkiit@gmail.com
+
+        **GitHub:** [jayaSiP](https://github.com/jayaSiP)
+
+        **Source Code:** [News Summarizer](https://github.com/jayaSiP/News-summarizer)
+        """
+    }
+)
 # ---------------- CUSTOM CSS ----------------
 
 st.markdown("""
